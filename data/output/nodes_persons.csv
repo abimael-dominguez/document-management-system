@@ -1,0 +1,12 @@
+person_id,name,email,role,organization_area,organization_unit,organization_subunit
+P_RESPONSABLE_TBD,Responsable TBD,tbd@example.com,Data Architecture Responsible,ENGINEERING,ARCHITECTURE,DATA ARCHITECTURE
+P007,Elena Analista,elena.analista@example.com,Information Security Analyst,ENGINEERING,CORPORATE SECURITY,INFORMATION SECURITY
+P_ABIMAEL_DATA,Abimael,abimael.mle@example.com,Machine Learning Engineer,ENGINEERING,DATA ENGINEERING,DATA MODELLING
+P_FRANCISCO_DATA,Francisco,francisco.architect@example.com,Senior Architect,ENGINEERING,ARCHITECTURE,CHANNELS & PUBLIC CLOUD
+P_MAGDA_DATA,Magda Karina,magda.mle@example.com,Machine Learning Engineer,ENGINEERING,DATA ENGINEERING,AIF DATA ENGINEERING
+P_JORGE_DATA,Jorge Blaborne,jorge.mle@example.com,Machine Learning Engineer,ENGINEERING,DATA ENGINEERING,DATA MODELLING
+P_MIGUEL_DATA,Miguel Israel,miguel.mle@example.com,Machine Learning Engineer,ENGINEERING,DATA ENGINEERING,DATA MODELLING
+P_CARLOS_DATA,Carlos Eduardo,carlos.mle@example.com,Machine Learning Engineer,ENGINEERING,DATA ENGINEERING,DATA MODELLING
+P_AUTO_OWNER,Mariana Financiamiento,mariana.financiamiento@example.com,Auto Finance Documentation Owner,COMMERCIAL CLIENT SOLUTIONS,,
+P_COMPLIANCE_ANALYST,Sofia Cumplimiento,sofia.cumplimiento@example.com,Compliance Analyst,ENGINEERING,CORPORATE SECURITY,INFORMATION SECURITY
+P_TDC_OWNER,Javier Tarjetas,javier.tarjetas@example.com,Credit Cards Documentation Owner,COMMERCIAL CLIENT SOLUTIONS,,

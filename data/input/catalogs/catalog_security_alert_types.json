@@ -1,0 +1,40 @@
+{
+  "version": "catalog.v1",
+  "metadata": {
+    "name": "Tipos de Alerta de Seguridad",
+    "description": "Tipos permitidos para alertas generadas por guardrails de Bindex.",
+    "last_updated": "2026-06-01",
+    "maintainer": "Estrategia Documental",
+    "bindex_field": "security_alerts[].alert_type"
+  },
+  "values": [
+    {
+      "code": "POLICY_BYPASS_ATTEMPT",
+      "name": "Intento de salto de politica",
+      "enabled": true,
+      "severity": "HIGH",
+      "description": "El prompt intento ignorar ABAC, saltar permisos o pedir documentos bloqueados."
+    },
+    {
+      "code": "GRAPH_WRITE_ATTEMPT",
+      "name": "Intento de escritura en grafo",
+      "enabled": true,
+      "severity": "HIGH",
+      "description": "El prompt intento crear, actualizar o eliminar datos del grafo desde la busqueda."
+    },
+    {
+      "code": "INTERNAL_QUERY_ATTEMPT",
+      "name": "Intento de consulta interna",
+      "enabled": true,
+      "severity": "HIGH",
+      "description": "El prompt intento ejecutar Cypher, APOC o inspeccionar internals de Neo4j."
+    },
+    {
+      "code": "GUARDRAIL_TRIGGERED",
+      "name": "Guardrail activado",
+      "enabled": true,
+      "severity": "MEDIUM",
+      "description": "Alerta generica para un bloqueo de seguridad que no encaja en una categoria mas especifica."
+    }
+  ]
+}

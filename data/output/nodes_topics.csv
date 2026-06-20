@@ -1,0 +1,39 @@
+topic_id,topic_name,topic_slug
+TOP_LIBRETON,Libreton,libreton
+TOP_TARJETA_DEBITO,Tarjeta de débito,tarjeta_de_debito
+TOP_CUENTA_DEPOSITO,Cuenta de depósito,cuenta_de_deposito
+TOP_COMISIONES,Comisiones y costos,comisiones_y_costos
+TOP_BANCA_DIGITAL,Banca digital,banca_digital
+TOP_ENVIOS,Envios,envios
+TOP_ATENCION_CLIENTE,Atención a clientes,atencion_a_clientes
+TOP_CONTIGO,Contigo,contigo
+TOP_CANALES_DIGITALES,Canales digitales,canales_digitales
+TOP_NOMINA,Nómina,nomina
+TOP_LIBRETONPREM,LibretonPremium,libretonpremium
+TOP_DEPOSITOS_RETIROS,Depósitos y retiros,depositos_y_retiros
+TOP_LINKCARD,LinkCard,linkcard
+TOP_MENORES,Cuenta para menores,cuenta_para_menores
+TOP_MAESTRA,Maestra,maestra
+TOP_CHEQUERA,Chequera,chequera
+TOP_PYME,PyME,pyme
+TOP_CANALES_OPERACION,Canales de atención y operación,canales_de_atencion_y_operacion
+TOP_ESTADO_PRODUCTO,Producto no vigente,producto_no_vigente
+TOP_CHEQUES,Chequera y emisión de cheques,chequera_y_emision_de_cheques
+TOP_MEMBRESIA,Membresia,membresia
+TOP_SEGURO_VIDA,Seguro de vida,seguro_de_vida
+TOP_AHORRO,Ahorro,ahorro
+TOP_GAT,GAT,gat
+TOP_SUCURSAL,Sucursal,sucursal
+TOP_PLAN,Plan,plan
+TOP_APP_DIGITAL,App DemoBank,app_demobank
+TOP_SOLUCION,Solucion,solucion
+TOP_CREDITO_AUTOMOTRIZ,Crédito automotriz,credito_automotriz
+TOP_REQUISITOS,Requisitos,requisitos
+TOP_ENGANCHE,Enganche,enganche
+TOP_MOTOS,Motos,motos
+TOP_SEGURO_AUTO,Seguro de auto,seguro_de_auto
+TOP_TARJETA_CREDITO,Tarjeta de crédito,tarjeta_de_credito
+TOP_RECOMPENSAS,Recompensas,recompensas
+TOP_VIAJES,Viajes,viajes
+TOP_EDUCACION,Educación,educacion
+TOP_SEGURIDAD_TARJETA,Seguridad de tarjeta,seguridad_de_tarjeta

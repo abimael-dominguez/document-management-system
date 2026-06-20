@@ -1,0 +1,60 @@
+{
+  "version": "catalog.v1",
+  "metadata": {
+    "name": "Encryption Methods",
+    "description": "Canonical protection or encryption methods known by Bindex.",
+    "last_updated": "2026-05-30",
+    "maintainer": "Estrategia Documental",
+    "bindex_field": "encryption_method"
+  },
+  "values": [
+    {
+      "code": "NONE",
+      "name": "None",
+      "enabled": true,
+      "description": "No encryption or protected access method is known."
+    },
+    {
+      "code": "UNKNOWN",
+      "name": "Unknown",
+      "enabled": true,
+      "description": "The source did not provide enough information to classify protection."
+    },
+    {
+      "code": "FILE_ENCRYPTION",
+      "name": "File encryption",
+      "enabled": true,
+      "description": "The file itself is encrypted."
+    },
+    {
+      "code": "KMS",
+      "name": "KMS",
+      "enabled": true,
+      "description": "The file is protected by a key management service."
+    },
+    {
+      "code": "SIGNED_URL",
+      "name": "Signed URL",
+      "enabled": true,
+      "description": "Access is granted through a signed URL."
+    },
+    {
+      "code": "TOKENIZED_URL",
+      "name": "Tokenized URL",
+      "enabled": true,
+      "description": "Access URL includes an opaque token or identifier."
+    },
+    {
+      "code": "APP_PROTECTED_URL",
+      "name": "App protected URL",
+      "enabled": true,
+      "description": "Access is mediated by an application route or service."
+    },
+    {
+      "code": "PASSWORD_PROTECTED",
+      "name": "Password protected",
+      "enabled": true,
+      "description": "Access requires a password outside normal document ACLs."
+    }
+  ]
+}

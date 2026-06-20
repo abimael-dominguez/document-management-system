@@ -1,0 +1,11 @@
+collection_id,collection_name,source_type,ingestion_batch,refresh_policy,active
+COLL_BLUE_SERVICING,Collection: Blue Servicing,mixed,bindex.v2-dummy-txts-20260611,incremental_on_change_or_demand,true
+COLL_AML,Collection: AML,pdf,bindex.v2-dummy-txts-20260611,incremental_on_change_or_demand,true
+COLL_RISK,Collection: Risk,mixed,bindex.v2-dummy-txts-20260611,incremental_on_change_or_demand,true
+COLL_RM,Collection: RM,mixed,bindex.v2-dummy-txts-20260611,incremental_on_change_or_demand,true
+COLL_ADVISE,Collection: Advise,mixed,bindex.v2-dummy-txts-20260611,incremental_on_change_or_demand,true
+COLL_NGA,Collection: NGA,mixed,bindex.v2-dummy-txts-20260611,incremental_on_change_or_demand,true
+COLL_AIFACTORY,Collection: AIFactory,mixed,bindex.v2-dummy-txts-20260611,incremental_on_change_or_demand,true
+COLL_BLUE_ENTERPRISE,Collection: Blue Enterprise,mixed,bindex.v2-dummy-txts-20260611,incremental_on_change_or_demand,true
+COLL_BLUE,Collection: Blue,mixed,bindex.v2-dummy-txts-20260611,incremental_on_change_or_demand,true
+COLL_KYC,Collection: KYC,mixed,bindex.v2-dummy-txts-20260611,incremental_on_change_or_demand,true

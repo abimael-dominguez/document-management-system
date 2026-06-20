@@ -1,0 +1,54 @@
+{
+  "version": "catalog.v1",
+  "metadata": {
+    "name": "Tipos de Fuente por Coleccion",
+    "description": "Categorias permitidas para source_type en nodes_collections.csv.",
+    "last_updated": "2026-05-16",
+    "maintainer": "Estrategia Documental",
+    "bindex_field": "nodes_collections.source_type"
+  },
+  "values": [
+    {
+      "code": "PDF",
+      "name": "PDF",
+      "enabled": true,
+      "description": "Documentos PDF tradicionales.",
+      "supports_chunking": true
+    },
+    {
+      "code": "DOCX",
+      "name": "Word",
+      "enabled": true,
+      "description": "Documentos Word.",
+      "supports_chunking": true
+    },
+    {
+      "code": "SHEETS",
+      "name": "Google Sheets",
+      "enabled": true,
+      "description": "Hojas de calculo (Google Sheets o equivalente).",
+      "supports_chunking": false
+    },
+    {
+      "code": "SLIDES",
+      "name": "Google Slides",
+      "enabled": true,
+      "description": "Presentaciones de Google Slides o equivalente.",
+      "supports_chunking": false
+    },
+    {
+      "code": "CSV",
+      "name": "CSV",
+      "enabled": true,
+      "description": "Tablas planas en formato CSV.",
+      "supports_chunking": false
+    },
+    {
+      "code": "OTHER",
+      "name": "Otro",
+      "enabled": true,
+      "description": "Formato no clasificado aun.",
+      "supports_chunking": false
+    }
+  ]
+}

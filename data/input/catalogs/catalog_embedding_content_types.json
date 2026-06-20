@@ -1,0 +1,40 @@
+{
+  "version": "catalog.v1",
+  "metadata": {
+    "name": "Tipos de Contenido para Embeddings",
+    "description": "Categorias permitidas para el campo content_type en nodes_embeddings.csv.",
+    "last_updated": "2026-05-16",
+    "maintainer": "Estrategia Documental",
+    "bindex_field": "nodes_embeddings.content_type"
+  },
+  "values": [
+    {
+      "code": "ABSTRACT",
+      "name": "Resumen del documento",
+      "enabled": true,
+      "description": "Embedding del abstract curado del documento.",
+      "recommended": true
+    },
+    {
+      "code": "REVIEWS_SUMMARY",
+      "name": "Resumen de resenas",
+      "enabled": true,
+      "description": "Embedding del resumen agregado de reviews del documento.",
+      "recommended": true
+    },
+    {
+      "code": "REVIEWS_ALL",
+      "name": "Resenas concatenadas",
+      "enabled": false,
+      "description": "Embedding de todas las reviews concatenadas. Mayor costo y ruido potencial.",
+      "recommended": false
+    },
+    {
+      "code": "TITLE",
+      "name": "Titulo",
+      "enabled": false,
+      "description": "Embedding del titulo del documento para reranking fino.",
+      "recommended": false
+    }
+  ]
+}

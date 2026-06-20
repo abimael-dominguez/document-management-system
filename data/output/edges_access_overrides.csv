@@ -1,0 +1,3 @@
+override_id,person_id,doc_id,override_type,access_level,reason,approved_by,valid_from,valid_until,active
+OVR_DOC001_SECURITY_INVESTIGATION_P007,P007,DOC001,SECURITY_INVESTIGATION,READ,Mock de acceso excepcional para investigacion de incidente con caducidad y aprobacion.,P_RESPONSABLE_TBD,2026-05-16T00:00:00+00:00,2026-12-31T23:59:59+00:00,true
+OVR_DOC026_COMPLIANCE_REVIEW_P007,P007,DOC026,COMPLIANCE_REVIEW,READ,Mock de revisión controlada para validar documentos sensibles del dataset v2.,P_RESPONSABLE_TBD,2026-05-19T00:00:00+00:00,2026-12-31T23:59:59+00:00,true

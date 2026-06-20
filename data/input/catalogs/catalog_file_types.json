@@ -1,0 +1,21 @@
+{
+  "version": "catalog.v1",
+  "metadata": {
+    "name": "Tipos de Archivo",
+    "description": "Formatos de archivo soportados en el catálogo documental. Valores en mayúsculas.",
+    "last_updated": "2026-05-15",
+    "bindex_field": "file_type"
+  },
+  "values": [
+    { "code": "PDF",  "name": "Portable Document Format",  "extension": ".pdf",  "enabled": true  },
+    { "code": "DOCX", "name": "Word Document",             "extension": ".docx", "enabled": true  },
+    { "code": "XLSX", "name": "Excel Spreadsheet",         "extension": ".xlsx", "enabled": true  },
+    { "code": "PPTX", "name": "PowerPoint Presentation",   "extension": ".pptx", "enabled": true  },
+    { "code": "TXT",  "name": "Text File",                 "extension": ".txt",  "enabled": true  },
+    { "code": "CSV",  "name": "Comma-Separated Values",    "extension": ".csv",  "enabled": true  },
+    { "code": "JSON", "name": "JSON Data File",            "extension": ".json", "enabled": true  },
+    { "code": "XML",  "name": "XML Document",              "extension": ".xml",  "enabled": true  },
+    { "code": "HTML", "name": "HTML Document",             "extension": ".html", "enabled": true  },
+    { "code": "LSX",  "name": "OpenOffice Sheet (legacy)", "extension": ".lsx",  "enabled": false }
+  ]
+}

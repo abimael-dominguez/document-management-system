@@ -1,0 +1,5 @@
+-r requirements.txt
+
+# App development and test tools. This file intentionally stays compatible with
+# the runtime dependency graph from requirements.txt.
+pytest

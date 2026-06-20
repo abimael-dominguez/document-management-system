@@ -1,0 +1,13 @@
+neo4j
+openai
+pydantic
+pydantic-settings
+python-dotenv
+fastapi
+uvicorn[standard]
+langchain
+langchain-openai
+langchain-neo4j
+langgraph
+langgraph-checkpoint-postgres
+psycopg[binary,pool]

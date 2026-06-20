@@ -1,0 +1,42 @@
+{
+  "version": "catalog.v1",
+  "metadata": {
+    "name": "Politicas de Refresco",
+    "description": "Valores permitidos para refresh_policy en nodes_collections.csv.",
+    "last_updated": "2026-05-16",
+    "maintainer": "Estrategia Documental",
+    "bindex_field": "nodes_collections.refresh_policy"
+  },
+  "values": [
+    {
+      "code": "INCREMENTAL_ON_CHANGE_OR_DEMAND",
+      "name": "Incremental por cambio o demanda",
+      "enabled": true,
+      "description": "Refresca solo por cambio significativo o solicitud de consulta."
+    },
+    {
+      "code": "INCREMENTAL_ON_CHANGE",
+      "name": "Incremental por cambio",
+      "enabled": true,
+      "description": "Refresca solo cuando cambia el contenido o metadatos clave."
+    },
+    {
+      "code": "ON_DEMAND_ONLY",
+      "name": "Solo bajo demanda",
+      "enabled": true,
+      "description": "No refresco programado; solo cuando una consulta lo requiere."
+    },
+    {
+      "code": "SCHEDULED_DAILY",
+      "name": "Programado diario",
+      "enabled": false,
+      "description": "Refresco automatico diario de la coleccion."
+    },
+    {
+      "code": "SCHEDULED_WEEKLY",
+      "name": "Programado semanal",
+      "enabled": false,
+      "description": "Refresco automatico semanal de la coleccion."
+    }
+  ]
+}

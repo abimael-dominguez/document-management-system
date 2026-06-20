@@ -1,0 +1,19 @@
+{
+  "version": "catalog.v1",
+  "metadata": {
+    "name": "Idiomas",
+    "description": "Idiomas soportados para documentos en el catálogo. Códigos ISO 639-1.",
+    "last_updated": "2026-05-15",
+    "bindex_field": "language"
+  },
+  "values": [
+    { "code": "es",    "name": "Español",       "enabled": true  },
+    { "code": "en",    "name": "Inglés",         "enabled": true  },
+    { "code": "pt",    "name": "Portugués",      "enabled": false },
+    { "code": "fr",    "name": "Francés",        "enabled": false },
+    { "code": "de",    "name": "Alemán",         "enabled": false },
+    { "code": "it",    "name": "Italiano",       "enabled": false },
+    { "code": "ca",    "name": "Catalán",        "enabled": false },
+    { "code": "multi", "name": "Multilenguaje",  "enabled": true  }
+  ]
+}

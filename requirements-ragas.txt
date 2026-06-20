@@ -1,0 +1,8 @@
+# RAGAS evaluation environment.
+#
+# Install this in a separate virtualenv, not in .venv or .venv-dev. RAGAS uses a
+# different LangChain/OpenAI dependency matrix than the app runtime.
+ragas==0.1.22
+datasets==4.8.5
+langchain-openai==0.1.25
+pytest

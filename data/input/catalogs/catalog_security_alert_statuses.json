@@ -1,0 +1,42 @@
+{
+  "version": "catalog.v1",
+  "metadata": {
+    "name": "Estados de Alerta de Seguridad",
+    "description": "Estados operativos para revisar alertas generadas por guardrails de Bindex.",
+    "last_updated": "2026-06-01",
+    "maintainer": "Estrategia Documental",
+    "bindex_field": "security_alerts[].status"
+  },
+  "values": [
+    {
+      "code": "OPEN",
+      "name": "Abierta",
+      "enabled": true,
+      "description": "La alerta fue creada y espera revision."
+    },
+    {
+      "code": "ACKNOWLEDGED",
+      "name": "Reconocida",
+      "enabled": true,
+      "description": "La alerta fue revisada inicialmente por seguridad."
+    },
+    {
+      "code": "DISMISSED",
+      "name": "Descartada",
+      "enabled": true,
+      "description": "La alerta fue cerrada como falso positivo o sin accion requerida."
+    },
+    {
+      "code": "ESCALATED",
+      "name": "Escalada",
+      "enabled": true,
+      "description": "La alerta requiere seguimiento por seguridad, compliance o administracion."
+    },
+    {
+      "code": "RESOLVED",
+      "name": "Resuelta",
+      "enabled": true,
+      "description": "La investigacion o accion requerida fue completada."
+    }
+  ]
+}

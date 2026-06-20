@@ -1,0 +1,82 @@
+{
+  "version": "catalog.v1",
+  "metadata": {
+    "name": "Tipos de Documento",
+    "description": "Clasificación funcional de documentos según su propósito y estructura de contenido. Útil para filtros, búsqueda y clasificación automática.",
+    "last_updated": "2026-05-15",
+    "maintainer": "Estrategia Documental",
+    "note": "abstract_pattern es una expresión orientativa para clasificación automática; no es regex estricto."
+  },
+  "values": [
+    {
+      "code": "FICHA_TCR",
+      "name": "Ficha TCR",
+      "enabled": true,
+      "description": "Documento que explica condiciones, términos y requisitos de un producto financiero de forma estructurada y estandarizada.",
+      "abstract_pattern": "La ficha TCR explica"
+    },
+    {
+      "code": "MANUAL_PRODUCTO",
+      "name": "Manual de Producto",
+      "enabled": true,
+      "description": "Guía detallada sobre el funcionamiento, características y uso de un producto o servicio bancario.",
+      "abstract_pattern": "Manual de producto"
+    },
+    {
+      "code": "CONDICIONES_GENERALES",
+      "name": "Condiciones Generales",
+      "enabled": true,
+      "description": "Documento legal que detalla las cláusulas y obligaciones aplicables a un producto o servicio.",
+      "abstract_pattern": "Condiciones generales que detallan"
+    },
+    {
+      "code": "FAQ",
+      "name": "Preguntas Frecuentes",
+      "enabled": true,
+      "description": "Recopilación de dudas comunes y sus respuestas orientada a usuarios finales o colaboradores.",
+      "abstract_pattern": "Preguntas frecuentes"
+    },
+    {
+      "code": "ARTICULO_EDUCATIVO",
+      "name": "Artículo Educativo",
+      "enabled": true,
+      "description": "Contenido informativo o de educación financiera dirigido a clientes o empleados.",
+      "abstract_pattern": "Artículos informativos orientados"
+    },
+    {
+      "code": "EXTRACTO_WEB",
+      "name": "Extracto Web",
+      "enabled": true,
+      "description": "Contenido capturado o exportado desde un canal digital (web, app) para referencia interna.",
+      "abstract_pattern": "Archivo extracto de la WEB"
+    },
+    {
+      "code": "POLITICA_INTERNA",
+      "name": "Política Interna",
+      "enabled": true,
+      "description": "Documento normativo que establece reglas, lineamientos o criterios de actuación internos.",
+      "abstract_pattern": "Política interna"
+    },
+    {
+      "code": "PROCEDIMIENTO",
+      "name": "Procedimiento Operativo",
+      "enabled": true,
+      "description": "Secuencia de pasos definidos para ejecutar un proceso o actividad de forma estandarizada.",
+      "abstract_pattern": "Procedimiento operativo"
+    },
+    {
+      "code": "REPORTE_EJECUTIVO",
+      "name": "Reporte Ejecutivo",
+      "enabled": true,
+      "description": "Documento de síntesis con indicadores, resultados o análisis destinado a la toma de decisiones directiva.",
+      "abstract_pattern": "Reporte ejecutivo"
+    },
+    {
+      "code": "OTRO",
+      "name": "Otro",
+      "enabled": true,
+      "description": "Documento que no encaja en ninguna categoría definida. Requiere revisión manual.",
+      "abstract_pattern": null
+    }
+  ]
+}

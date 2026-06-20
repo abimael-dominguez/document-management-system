@@ -1,0 +1,48 @@
+{
+  "version": "catalog.v1",
+  "metadata": {
+    "name": "Motivos de Re-Embedding",
+    "description": "Motivos permitidos para el campo dirty_reason en nodes_embeddings.csv.",
+    "last_updated": "2026-05-16",
+    "maintainer": "Estrategia Documental",
+    "bindex_field": "nodes_embeddings.dirty_reason"
+  },
+  "values": [
+    {
+      "code": "INITIAL_LOAD",
+      "name": "Carga inicial",
+      "enabled": true,
+      "description": "Documento embebido por primera vez."
+    },
+    {
+      "code": "CONTENT_CHANGED",
+      "name": "Cambio de contenido",
+      "enabled": true,
+      "description": "Cambio relevante en abstract, reviews o metadatos clave."
+    },
+    {
+      "code": "MODEL_UPGRADE",
+      "name": "Upgrade de modelo",
+      "enabled": true,
+      "description": "Re-embedding por cambio de modelo o version de embedding."
+    },
+    {
+      "code": "ON_DEMAND",
+      "name": "Bajo demanda",
+      "enabled": true,
+      "description": "Generado en tiempo de consulta por falta de embedding vigente."
+    },
+    {
+      "code": "HOT_DOCUMENT",
+      "name": "Documento popular",
+      "enabled": true,
+      "description": "Actualizacion priorizada por alta demanda de busqueda/consulta."
+    },
+    {
+      "code": "SCHEDULED_REFRESH",
+      "name": "Refresco programado",
+      "enabled": true,
+      "description": "Refresco periodico preventivo."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "version": "catalog.v1",
+  "metadata": {
+    "name": "Niveles de Sensibilidad",
+    "description": "Clasificación corporativa de sensibilidad para activos documentales. Fuente: TR-MX-NO-ENG-003-21 y CIDA-2026.",
+    "last_updated": "2026-05-15",
+    "maintainer": "Seguridad Informática / Estrategia Documental",
+    "bindex_field": "sensitivity_level",
+    "legacy_mapping": { "Private": "Restricted" }
+  },
+  "values": [
+    {
+      "code": "Public",
+      "name": "Pública",
+      "protection_level": "Básico",
+      "enabled": true,
+      "description": "Información cuya divulgación no genera daño relevante para la organización.",
+      "examples": "Material institucional público, contenidos autorizados para difusión externa."
+    },
+    {
+      "code": "Internal",
+      "name": "Interna",
+      "protection_level": "Controlado",
+      "enabled": true,
+      "description": "Información de uso organizacional no destinada al público general.",
+      "examples": "Procedimientos internos, documentación operativa de uso interno."
+    },
+    {
+      "code": "Confidential",
+      "name": "Confidencial",
+      "protection_level": "Alto",
+      "enabled": true,
+      "description": "Información cuyo acceso debe limitarse a personal autorizado por su sensibilidad.",
+      "examples": "Datos de clientes, documentos de proyectos, información de empleados o proveedores."
+    },
+    {
+      "code": "Restricted",
+      "name": "Restringida",
+      "protection_level": "Reforzado",
+      "enabled": true,
+      "description": "Información con mayor criticidad, cuya exposición puede causar afectaciones significativas.",
+      "examples": "Información regulada, documentación funcional o técnica sensible."
+    },
+    {
+      "code": "Secret",
+      "name": "Secreta",
+      "protection_level": "Muy alto",
+      "enabled": true,
+      "description": "Información altamente sensible cuya exposición comprometería procesos clave o activos críticos.",
+      "examples": "Información estratégica, documentación crítica de seguridad."
+    },
+    {
+      "code": "Critically_Confidential",
+      "name": "Críticamente confidencial",
+      "protection_level": "Máximo",
+      "enabled": true,
+      "description": "Información de máxima sensibilidad que requiere el nivel más estricto de control.",
+      "examples": "Datos personales sensibles, secretos de seguridad, información financiera especialmente delicada."
+    }
+  ]
+}

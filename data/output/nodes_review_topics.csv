@@ -1,0 +1,20 @@
+review_topic_id,topic_name,topic_slug,topic_type
+RVT_VIGENCIA,Vigencia,vigencia,risk
+RVT_TRAZABILIDAD,Trazabilidad,trazabilidad,theme
+RVT_CALIDAD,Calidad documental,calidad_documental,theme
+RVT_ATENCION_CLIENTES,Atencion a clientes,atencion_a_clientes,theme
+RVT_CANALES_DIGITALES,Canales digitales,canales_digitales,entity
+RVT_REQUISITOS,Requisitos,requisitos,theme
+RVT_COMISIONES,Comisiones,comisiones,theme
+RVT_OPERACION,Operación cotidiana,operacion_cotidiana,theme
+RVT_SEGURIDAD,Seguridad,seguridad,theme
+RVT_CREDITO_AUTOMOTRIZ,Crédito automotriz,credito_automotriz,domain
+RVT_SEGURO_AUTO,Seguro de auto,seguro_de_auto,theme
+RVT_ENGANCHE,Enganche,enganche,theme
+RVT_FINANCIAMIENTO_MARCA,Financiamiento de marca,financiamiento_de_marca,theme
+RVT_SEGUROS,Seguros,seguros,theme
+RVT_CUMPLIMIENTO,Cumplimiento,cumplimiento,risk
+RVT_TARJETA_CREDITO,Tarjeta de crédito,tarjeta_de_credito,domain
+RVT_SEGURIDAD_TARJETA,Seguridad de tarjeta,seguridad_de_tarjeta,risk
+RVT_PAGOS,Pagos,pagos,theme
+RVT_RECOMPENSAS,Recompensas,recompensas,theme

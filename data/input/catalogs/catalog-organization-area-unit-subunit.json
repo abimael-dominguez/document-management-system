@@ -1,0 +1,442 @@
+{
+  "catalog_departments": [
+    {
+      "id": "S0000001",
+      "organization_root": "DemoBank",
+      "subordinates": [
+        {
+          "id": "S0011081",
+          "organization_top": "CHAIR",
+          "subordinates": [
+            {
+              "id": "S0003824",
+              "organization_area": "DemoBank FOUNDATION",
+              "subordinates": [
+                {
+                  "id": null,
+                  "organization_unit": "ANÁLISIS",
+                  "subordinates": []
+                },
+                {
+                  "id": null,
+                  "organization_unit": "AREA JURÍDICA Y FINANCIERA",
+                  "subordinates": []
+                },
+                {
+                  "id": null,
+                  "organization_unit": "COMUNICACIÓN Y RRII",
+                  "subordinates": []
+                },
+                {
+                  "id": null,
+                  "organization_unit": "GABINETE DE DIRECCIÓN",
+                  "subordinates": []
+                },
+                {
+                  "id": null,
+                  "organization_unit": "PROYECTOS, BECAS Y PREMIOS",
+                  "subordinates": []
+                }
+              ]
+            },
+            {
+              "id": "S0008560",
+              "organization_area": "CHAIR & CEO OFFICE, RESEARCH AND PUBLIC AFFAIRS",
+              "subordinates": [
+                {
+                  "id": null,
+                  "organization_unit": "DemoBank RESEARCH",
+                  "subordinates": []
+                },
+                {
+                  "id": null,
+                  "organization_unit": "CHAIR & CEO OFFICE - PROTOCOL",
+                  "subordinates": []
+                },
+                {
+                  "id": null,
+                  "organization_unit": "CHAIR & CEO OFFICE - TEAM",
+                  "subordinates": []
+                },
+                {
+                  "id": null,
+                  "organization_unit": "PUBLIC AFFAIRS",
+                  "subordinates": []
+                }
+              ]
+            },
+            {
+              "id": "S0015089",
+              "organization_area": "COMMUNICATIONS",
+              "subordinates": [
+                {
+                  "id": null,
+                  "organization_unit": "COMMUNICATIONS",
+                  "subordinates": []
+                },
+                {
+                  "id": null,
+                  "organization_unit": "COMMUNICATIONS STRATEGY,TRANSFORMATION & PERFORMANCE",
+                  "subordinates": []
+                },
+                {
+                  "id": null,
+                  "organization_unit": "REPUTATION",
+                  "subordinates": []
+                }
+              ]
+            },
+            {
+              "id": "S0000077",
+              "organization_area": "DATA",
+              "subordinates": [
+                {
+                  "id": null,
+                  "organization_unit": "ANALYTICS TRANSFORMATION",
+                  "subordinates": []
+                },
+                {
+                  "id": null,
+                  "organization_unit": "BUSINESS ANALYTICS",
+                  "subordinates": []
+                },
+                {
+                  "id": null,
+                  "organization_unit": "DATA & ANALYTICS ENABLEMENT",
+                  "subordinates": []
+                },
+                {
+                  "id": null,
+                  "organization_unit": "DATA COMMERCIAL, CIB AND SUSTAINABILITY",
+                  "subordinates": []
+                },
+                {
+                  "id": null,
+                  "organization_unit": "DATA STRATEGIC PROJECTS",
+                  "subordinates": []
+                }
+              ]
+            },
+            {
+              "id": "S0012371",
+              "organization_area": "ENGINEERING",
+              "subordinates": [
+                {
+                  "id": "S0014105",
+                  "organization_unit": "ARCHITECTURE",
+                  "subordinates": [
+                    {
+                      "id": "S0077034",
+                      "organization_subunit": "AMERICA ARCHITECTURE",
+                      "subordinates": []
+                    },
+                    {
+                      "id": null,
+                      "organization_subunit": "ARTIFICIAL INTELLIGENCE & IPA ARCHITECTURE",
+                      "subordinates": []
+                    },
+                    {
+                      "id": null,
+                      "organization_subunit": "CHANNELS & PUBLIC CLOUD",
+                      "subordinates": []
+                    },
+                    {
+                      "id": null,
+                      "organization_subunit": "CORE BANKING ARCHITECTURE",
+                      "subordinates": []
+                    },
+                    {
+                      "id": null,
+                      "organization_subunit": "DATA ARCHITECTURE",
+                      "subordinates": []
+                    }
+                  ]
+                },
+                {
+                  "id": "S0094279",
+                  "organization_unit": "BPE & OPERATIONS",
+                  "subordinates": [
+                    {
+                      "id": null,
+                      "organization_subunit": "ADVANCED ANALYTICS COE ENGINEERING",
+                      "subordinates": []
+                    },
+                    {
+                      "id": null,
+                      "organization_subunit": "DATA GOVERNANCE ENGINEERING",
+                      "subordinates": []
+                    },
+                    {
+                      "id": null,
+                      "organization_subunit": "GLOBAL BPE",
+                      "subordinates": []
+                    },
+                    {
+                      "id": null,
+                      "organization_subunit": "OPERATIONS TRANSFORMATION",
+                      "subordinates": []
+                    },
+                    {
+                      "id": null,
+                      "organization_subunit": "STRATEGY, PERFORMANCE & CONTROL BPE",
+                      "subordinates": []
+                    }
+                  ]
+                },
+                {
+                  "id": "S0011322",
+                  "organization_unit": "CORPORATE FUNCTIONS ENGINEERING",
+                  "subordinates": [
+                    {
+                      "id": null,
+                      "organization_subunit": "ARCHITECTURE & INFRASTRUCTURE (CFE)",
+                      "subordinates": []
+                    },
+                    {
+                      "id": null,
+                      "organization_subunit": "AUD.LEGAL&CHAIRMAN UNITS (CFE)",
+                      "subordinates": []
+                    },
+                    {
+                      "id": null,
+                      "organization_subunit": "BPE (CFE)",
+                      "subordinates": []
+                    },
+                    {
+                      "id": null,
+                      "organization_subunit": "ENTERPRISE RISK CFE",
+                      "subordinates": []
+                    },
+                    {
+                      "id": null,
+                      "organization_subunit": "FINANCE (CFE)",
+                      "subordinates": []
+                    }
+                  ]
+                },
+                {
+                  "id": "S0006183",
+                  "organization_unit": "CORPORATE SECURITY",
+                  "subordinates": [
+                    {
+                      "id": null,
+                      "organization_subunit": "INFORMATION SECURITY",
+                      "subordinates": []
+                    },
+                    {
+                      "id": null,
+                      "organization_subunit": "PHYSICAL SECURITY",
+                      "subordinates": []
+                    },
+                    {
+                      "id": null,
+                      "organization_subunit": "SECURITY BPE",
+                      "subordinates": []
+                    },
+                    {
+                      "id": null,
+                      "organization_subunit": "SECURITY CULTURE & PEOPLE BEHAVIOURS",
+                      "subordinates": []
+                    },
+                    {
+                      "id": null,
+                      "organization_subunit": "SECURITY IN THIRD PARTIES",
+                      "subordinates": []
+                    }
+                  ]
+                },
+                {
+                  "id": "S0004630",
+                  "organization_unit": "DATA ENGINEERING",
+                  "subordinates": [
+                    {
+                      "id": null,
+                      "organization_subunit": "AIF DATA ENGINEERING",
+                      "subordinates": []
+                    },
+                    {
+                      "id": null,
+                      "organization_subunit": "DATA ENGINEERING ARCHITECTURE",
+                      "subordinates": []
+                    },
+                    {
+                      "id": null,
+                      "organization_subunit": "DATA MODELLING",
+                      "subordinates": []
+                    },
+                    {
+                      "id": null,
+                      "organization_subunit": "DATA SECURITY",
+                      "subordinates": []
+                    },
+                    {
+                      "id": null,
+                      "organization_subunit": "GLOBAL DATA HUB",
+                      "subordinates": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "S0010147",
+          "organization_top": "CHIEF EXECUTIVE OFFICER",
+          "subordinates": [
+            {
+              "id": null,
+              "organization_area": "COMMERCIAL CLIENT SOLUTIONS",
+              "subordinates": []
+            },
+            {
+              "id": null,
+              "organization_area": "CORPORATE & INVESTMENT BANKING",
+              "subordinates": []
+            },
+            {
+              "id": null,
+              "organization_area": "COUNTRY MANAGER MEXICO",
+              "subordinates": []
+            },
+            {
+              "id": null,
+              "organization_area": "COUNTRY MANAGER SPAIN",
+              "subordinates": []
+            },
+            {
+              "id": null,
+              "organization_area": "COUNTRY MONITORING",
+              "subordinates": []
+            }
+          ]
+        },
+        {
+          "id": "S0003443",
+          "organization_top": "INTERNAL AUDIT",
+          "subordinates": [
+            {
+              "id": null,
+              "organization_area": "ARGENTINA IA",
+              "subordinates": []
+            },
+            {
+              "id": null,
+              "organization_area": "ARGENTINA IA POOL",
+              "subordinates": []
+            },
+            {
+              "id": "S0009470",
+              "organization_area": "AUDIT CORE HUB",
+              "subordinates": [
+                {
+                  "id": null,
+                  "organization_unit": "RIESGOS FINANCIEROS & METODOLOGIA Y SUPERVISORES",
+                  "subordinates": []
+                },
+                {
+                  "id": null,
+                  "organization_unit": "RIESGOS NO FINANCIEROS & HERRAMIENTAS / DHD",
+                  "subordinates": []
+                },
+                {
+                  "id": null,
+                  "organization_unit": "RIESGOS TECNOLOGICOS Y TRANSACCIONALES & PORTFOLIO",
+                  "subordinates": []
+                }
+              ]
+            },
+            {
+              "id": null,
+              "organization_area": "BUSINESS UNITS IA (S&CIB, CS, DIGITAL BANKS)",
+              "subordinates": []
+            },
+            {
+              "id": null,
+              "organization_area": "CHILE IA",
+              "subordinates": []
+            }
+          ]
+        },
+        {
+          "id": "S0014622",
+          "organization_top": "REGULATION, INTERNAL CONTROL & COMPLIANCE",
+          "subordinates": [
+            {
+              "id": "S0001642",
+              "organization_area": "COMPLIANCE",
+              "subordinates": [
+                {
+                  "id": "S0003229",
+                  "organization_unit": "AML COMPLIANCE",
+                  "subordinates": [
+                    {
+                      "id": null,
+                      "organization_subunit": "AML LIFECYCLE TRANSFORMATION",
+                      "subordinates": []
+                    },
+                    {
+                      "id": null,
+                      "organization_subunit": "AML Program Deployment",
+                      "subordinates": []
+                    },
+                    {
+                      "id": null,
+                      "organization_subunit": "AML Risk Assessment & Transaction Monitoring oversight",
+                      "subordinates": []
+                    },
+                    {
+                      "id": null,
+                      "organization_subunit": "SANCTIONS & AML INTELLIGENCE",
+                      "subordinates": []
+                    }
+                  ]
+                },
+                {
+                  "id": null,
+                  "organization_unit": "ComplianceModel, Assurance&BEX",
+                  "subordinates": []
+                },
+                {
+                  "id": null,
+                  "organization_unit": "CORPORATE COMPLIANCE",
+                  "subordinates": []
+                },
+                {
+                  "id": null,
+                  "organization_unit": "CUSTOMER COMPLIANCE",
+                  "subordinates": []
+                },
+                {
+                  "id": null,
+                  "organization_unit": "DPO",
+                  "subordinates": []
+                }
+              ]
+            },
+            {
+              "id": null,
+              "organization_area": "E&O RISK CONTROL",
+              "subordinates": []
+            },
+            {
+              "id": null,
+              "organization_area": "INTERNAL FINANCIAL CONTROL",
+              "subordinates": []
+            },
+            {
+              "id": null,
+              "organization_area": "NFR STRATEGY, GOVERNANCE & MONITORING",
+              "subordinates": []
+            },
+            {
+              "id": null,
+              "organization_area": "PEOPLE, PROCESSES & THIRD PARTY RCS",
+              "subordinates": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

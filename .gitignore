@@ -1,0 +1,40 @@
+# macOS
+.DS_Store
+
+# Python cache/bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+.venv-dev/
+.venv-ragas/
+venv/
+env/
+
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.playwright-cli/
+
+# Frontend local artifacts
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+
+# Local temp artifacts
+tmp/
+google-cloud-cli-*.tar.gz
+
+# Generated graph exports
+data/input/pdfs
+data/input/txts
+data/input/*__new.json

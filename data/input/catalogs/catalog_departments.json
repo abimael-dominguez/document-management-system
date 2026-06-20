@@ -1,0 +1,72 @@
+{
+  "version": "catalog.v1",
+  "metadata": {
+    "name": "Departamentos",
+    "description": "Unidades organizacionales responsables de los documentos en el grafo. Los dept_id normalizados (DEP_*) son el estándar; DEP001 es el ID legacy actualmente en uso en el dataset de entrada.",
+    "last_updated": "2026-05-15",
+    "maintainer": "Estrategia Documental",
+    "bindex_field": "department.dept_id"
+  },
+  "values": [
+    {
+      "dept_id": "DEP001",
+      "dept_name": "Estrategia Documental",
+      "enabled": true,
+      "description": "Unidad responsable de la gestión, catalogación y ciclo de vida de los activos documentales del programa KB Blue. ID legacy actualmente en uso en el dataset de entrada."
+    },
+    {
+      "dept_id": "DEP_NEGOCIO_MINORISTA",
+      "dept_name": "Negocio Minorista",
+      "enabled": true,
+      "description": "Área comercial de productos y servicios para clientes individuales: cuentas, consumo, nómina, tarjetas y puntos."
+    },
+    {
+      "dept_id": "DEP_SEGUROS",
+      "dept_name": "Seguros",
+      "enabled": true,
+      "description": "Área de productos de seguros: vida, salud, auto y daños. Gestiona pólizas y documentación normativa asociada."
+    },
+    {
+      "dept_id": "DEP_CREDITOS",
+      "dept_name": "Créditos",
+      "enabled": true,
+      "description": "Área de financiamiento: crédito hipotecario, automotriz y tarjetas de crédito."
+    },
+    {
+      "dept_id": "DEP_PATRIMONIAL",
+      "dept_name": "Banca Patrimonial",
+      "enabled": true,
+      "description": "Área de gestión de inversiones, fondos y portafolios para clientes de alto valor patrimonial."
+    },
+    {
+      "dept_id": "DEP_RIESGOS",
+      "dept_name": "Riesgos y Cumplimiento",
+      "enabled": true,
+      "description": "Unidad responsable de la gestión de riesgo operacional, crédito, mercado y cumplimiento normativo interno y regulatorio."
+    },
+    {
+      "dept_id": "DEP_TECNOLOGIA",
+      "dept_name": "Tecnología e Ingeniería",
+      "enabled": true,
+      "description": "Área de desarrollo de plataformas digitales, infraestructura, arquitectura de soluciones y canales digitales."
+    },
+    {
+      "dept_id": "DEP_OPERACIONES",
+      "dept_name": "Operaciones",
+      "enabled": true,
+      "description": "Área de back-office: procesamiento de transacciones, gestión de sucursales y soporte operativo."
+    },
+    {
+      "dept_id": "DEP_JURIDICO",
+      "dept_name": "Jurídico",
+      "enabled": true,
+      "description": "Área legal: contratos, litigios, opiniones jurídicas y cumplimiento regulatorio sectorial."
+    },
+    {
+      "dept_id": "DEP_DATOS_ANALITICA",
+      "dept_name": "Datos y Analítica",
+      "enabled": true,
+      "description": "Área de gobierno del dato, analítica avanzada, modelos de datos y gestión de activos informacionales."
+    }
+  ]
+}

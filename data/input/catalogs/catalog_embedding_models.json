@@ -1,0 +1,40 @@
+{
+  "version": "catalog.v1",
+  "metadata": {
+    "name": "Modelos de Embedding Permitidos",
+    "description": "Catalogo de modelos autorizados para el campo embedding_model en nodes_embeddings.csv.",
+    "last_updated": "2026-05-16",
+    "maintainer": "Estrategia Documental",
+    "bindex_field": "nodes_embeddings.embedding_model"
+  },
+  "values": [
+    {
+      "code": "PENDING_EXTERNAL_VECTORIZER",
+      "name": "Pendiente vectorizador externo",
+      "enabled": true,
+      "description": "Placeholder mientras se ejecuta el pipeline externo de embeddings.",
+      "provider": "N/A"
+    },
+    {
+      "code": "TEXT_EMBEDDING_3_SMALL",
+      "name": "text-embedding-3-small",
+      "enabled": true,
+      "description": "Modelo balanceado costo/calidad para retrieval general.",
+      "provider": "OpenAI"
+    },
+    {
+      "code": "TEXT_EMBEDDING_3_LARGE",
+      "name": "text-embedding-3-large",
+      "enabled": true,
+      "description": "Modelo de mayor calidad semantica con mayor costo.",
+      "provider": "OpenAI"
+    },
+    {
+      "code": "BGE_MULTILINGUAL",
+      "name": "bge-m3",
+      "enabled": false,
+      "description": "Alternativa open-source multilingue para despliegues locales.",
+      "provider": "Open-source"
+    }
+  ]
+}

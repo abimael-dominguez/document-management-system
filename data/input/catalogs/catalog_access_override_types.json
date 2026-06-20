@@ -1,0 +1,68 @@
+{
+  "version": "catalog.v1",
+  "metadata": {
+    "name": "Tipos de Override de Acceso",
+    "description": "Tipos permitidos para accesos excepcionales, temporales y auditables sobre documentos.",
+    "last_updated": "2026-06-01",
+    "maintainer": "Estrategia Documental",
+    "bindex_field": "access_overrides[].override_type"
+  },
+  "values": [
+    {
+      "code": "BREAK_GLASS",
+      "name": "Acceso de emergencia",
+      "enabled": true,
+      "description": "Acceso excepcional de emergencia para continuidad operativa o investigacion critica. Debe ser temporal, aprobado y auditado.",
+      "requires_reason": true,
+      "requires_approval": true,
+      "requires_valid_until": true
+    },
+    {
+      "code": "AUDIT",
+      "name": "Auditoria",
+      "enabled": true,
+      "description": "Acceso temporal para revision de auditoria interna o externa bajo evidencia de aprobacion.",
+      "requires_reason": true,
+      "requires_approval": true,
+      "requires_valid_until": true
+    },
+    {
+      "code": "LEGAL_HOLD",
+      "name": "Retencion legal",
+      "enabled": true,
+      "description": "Acceso excepcional asociado a preservacion, revision legal o requerimientos regulatorios.",
+      "requires_reason": true,
+      "requires_approval": true,
+      "requires_valid_until": true
+    },
+    {
+      "code": "SECURITY_INVESTIGATION",
+      "name": "Investigacion de seguridad",
+      "enabled": true,
+      "description": "Acceso temporal para analisis de incidentes, actividad sospechosa o investigacion de ciberseguridad.",
+      "requires_reason": true,
+      "requires_approval": true,
+      "requires_valid_until": true
+    },
+    {
+      "code": "COMPLIANCE_REVIEW",
+      "name": "Revision de cumplimiento",
+      "enabled": true,
+      "description": "Acceso temporal para validar clasificacion, retencion, sensibilidad o cumplimiento normativo.",
+      "requires_reason": true,
+      "requires_approval": true,
+      "requires_valid_until": true
+    },
+    {
+      "code": "JUSTIFIED_ACCESS_REQUEST",
+      "name": "Solicitud justificada de acceso",
+      "enabled": true,
+      "description": "Acceso temporal READ solicitado desde Bindex por un usuario, con justificacion, aprobacion y ventana de vigencia auditadas.",
+      "requires_reason": true,
+      "requires_approval": true,
+      "requires_valid_until": true,
+      "self_service_allowed": true,
+      "max_duration_hours": 720
+    }
+  ]
+}

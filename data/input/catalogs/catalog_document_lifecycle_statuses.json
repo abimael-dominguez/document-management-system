@@ -1,0 +1,85 @@
+{
+  "version": "catalog.v1",
+  "metadata": {
+    "name": "Document Lifecycle Statuses",
+    "description": "Canonical operational lifecycle states for Bindex documents.",
+    "last_updated": "2026-05-30",
+    "maintainer": "Estrategia Documental",
+    "bindex_field": "lifecycle_status",
+    "hierarchy_note": "lifecycle_rank documents the recommended progression. Higher rank means the document is further along its lifecycle, but Bindex should still treat lifecycle_status as one mutually exclusive current state.",
+    "recommended_progression": [
+      "DRAFT",
+      "IN_REVIEW",
+      "CURRENT",
+      "SUPERSEDED",
+      "ARCHIVED",
+      "PENDING_DELETION",
+      "DELETED"
+    ]
+  },
+  "values": [
+    {
+      "code": "DRAFT",
+      "name": "Draft",
+      "enabled": true,
+      "lifecycle_rank": 10,
+      "terminal": false,
+      "allowed_next_statuses": ["IN_REVIEW", "DELETED"],
+      "description": "Document is being prepared and is not yet a trusted current version."
+    },
+    {
+      "code": "IN_REVIEW",
+      "name": "In review",
+      "enabled": true,
+      "lifecycle_rank": 20,
+      "terminal": false,
+      "allowed_next_statuses": ["DRAFT", "CURRENT", "ARCHIVED"],
+      "description": "Document needs validation before it can be treated as current."
+    },
+    {
+      "code": "CURRENT",
+      "name": "Current",
+      "enabled": true,
+      "lifecycle_rank": 30,
+      "terminal": false,
+      "allowed_next_statuses": ["IN_REVIEW", "SUPERSEDED", "ARCHIVED", "PENDING_DELETION"],
+      "description": "Document is the current trusted version."
+    },
+    {
+      "code": "SUPERSEDED",
+      "name": "Superseded",
+      "enabled": true,
+      "lifecycle_rank": 40,
+      "terminal": false,
+      "allowed_next_statuses": ["ARCHIVED", "PENDING_DELETION"],
+      "description": "Document has been replaced by a newer version."
+    },
+    {
+      "code": "ARCHIVED",
+      "name": "Archived",
+      "enabled": true,
+      "lifecycle_rank": 50,
+      "terminal": false,
+      "allowed_next_statuses": ["PENDING_DELETION"],
+      "description": "Document is preserved for history or audit but is not active guidance."
+    },
+    {
+      "code": "PENDING_DELETION",
+      "name": "Pending deletion",
+      "enabled": true,
+      "lifecycle_rank": 60,
+      "terminal": false,
+      "allowed_next_statuses": ["ARCHIVED", "DELETED"],
+      "description": "Document is queued for disposal under governance controls."
+    },
+    {
+      "code": "DELETED",
+      "name": "Deleted",
+      "enabled": true,
+      "lifecycle_rank": 70,
+      "terminal": true,
+      "allowed_next_statuses": [],
+      "description": "Document has been removed from the active source system."
+    }
+  ]
+}

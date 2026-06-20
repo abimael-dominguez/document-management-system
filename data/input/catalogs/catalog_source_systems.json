@@ -1,0 +1,66 @@
+{
+  "version": "catalog.v1",
+  "metadata": {
+    "name": "Source Systems",
+    "description": "Canonical external repositories or systems from which Bindex receives document metadata.",
+    "last_updated": "2026-05-30",
+    "maintainer": "Estrategia Documental",
+    "bindex_field": "source_system"
+  },
+  "values": [
+    {
+      "code": "GOOGLE_DRIVE",
+      "name": "Google Drive",
+      "enabled": true,
+      "description": "Document originated from Google Drive."
+    },
+    {
+      "code": "OPENTEXT",
+      "name": "OpenText",
+      "enabled": true,
+      "description": "Document originated from OpenText."
+    },
+    {
+      "code": "CORE_DOCUMENTS",
+      "name": "Core Documents",
+      "enabled": true,
+      "description": "Document originated from a Core Documents repository."
+    },
+    {
+      "code": "APP_ENGINE_CMS",
+      "name": "App Engine CMS",
+      "enabled": true,
+      "description": "Document originated from an App Engine backed content system."
+    },
+    {
+      "code": "SHAREPOINT",
+      "name": "SharePoint",
+      "enabled": true,
+      "description": "Document originated from SharePoint."
+    },
+    {
+      "code": "GCS",
+      "name": "Google Cloud Storage",
+      "enabled": true,
+      "description": "Document originated from Google Cloud Storage."
+    },
+    {
+      "code": "S3",
+      "name": "Amazon S3",
+      "enabled": true,
+      "description": "Document originated from Amazon S3."
+    },
+    {
+      "code": "MANUAL_UPLOAD",
+      "name": "Manual upload",
+      "enabled": true,
+      "description": "Document was manually uploaded or curated."
+    },
+    {
+      "code": "UNKNOWN",
+      "name": "Unknown",
+      "enabled": true,
+      "description": "Source system is not known."
+    }
+  ]
+}

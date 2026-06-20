@@ -1,0 +1,118 @@
+{
+  "version": "catalog.v1",
+  "metadata": {
+    "name": "Dominios de Negocio",
+    "description": "Agrupaciones de alto nivel que clasifican los documentos por línea de negocio o producto DemoBank México. Extraídos del inventario KB Blue (RAW_DATA).",
+    "last_updated": "2026-05-15",
+    "maintainer": "Estrategia Documental",
+    "bindex_field": "domain.domain_id",
+    "note": "El dataset de entrada actual usa DOM_TBD como placeholder; será enriquecido en la siguiente iteración."
+  },
+  "values": [
+    {
+      "domain_id": "DOM_CONSUMO",
+      "domain_name": "Consumo",
+      "dept_id": "DEP_NEGOCIO_MINORISTA",
+      "enabled": true,
+      "description": "Productos de consumo personal: préstamos, adelantos de sueldo, crédito nómina y financiamiento a corto plazo."
+    },
+    {
+      "domain_id": "DOM_CREDITO_AUTO",
+      "domain_name": "Crédito Automotriz",
+      "dept_id": "DEP_NEGOCIO_MINORISTA",
+      "enabled": true,
+      "description": "Financiamiento para adquisición de vehículos nuevos y usados, incluyendo seguros vinculados."
+    },
+    {
+      "domain_id": "DOM_SEGUROS_AUTO",
+      "domain_name": "Seguros Auto",
+      "dept_id": "DEP_SEGUROS",
+      "enabled": true,
+      "description": "Productos de seguro de automóvil: cobertura de daños, robo y responsabilidad civil."
+    },
+    {
+      "domain_id": "DOM_SEGUROS_DANOS",
+      "domain_name": "Seguros Daños",
+      "dept_id": "DEP_SEGUROS",
+      "enabled": true,
+      "description": "Seguros de bienes patrimoniales: hogar, negocio y activos físicos contra siniestros."
+    },
+    {
+      "domain_id": "DOM_SEGUROS_SALUD",
+      "domain_name": "Seguros Salud",
+      "dept_id": "DEP_SEGUROS",
+      "enabled": true,
+      "description": "Productos de salud y hospitalización: gastos médicos mayores, dentales y de accidentes personales."
+    },
+    {
+      "domain_id": "DOM_SEGUROS_VIDA",
+      "domain_name": "Seguros Vida",
+      "dept_id": "DEP_SEGUROS",
+      "enabled": true,
+      "description": "Seguros de vida: cobertura por fallecimiento, invalidez total y enfermedades graves."
+    },
+    {
+      "domain_id": "DOM_CUENTAS_TDD",
+      "domain_name": "Cuentas y TDD",
+      "dept_id": "DEP_NEGOCIO_MINORISTA",
+      "enabled": true,
+      "description": "Cuentas de depósito a la vista y tarjetas de débito: apertura, operación, envíos de dinero y servicios asociados."
+    },
+    {
+      "domain_id": "DOM_CREDITO_HIPOTECARIO",
+      "domain_name": "Crédito Hipotecario",
+      "dept_id": "DEP_CREDITOS",
+      "enabled": true,
+      "description": "Financiamiento para adquisición, construcción y mejora de inmuebles residenciales."
+    },
+    {
+      "domain_id": "DOM_INVERSIONES",
+      "domain_name": "Inversiones",
+      "dept_id": "DEP_PATRIMONIAL",
+      "enabled": true,
+      "description": "Productos de ahorro e inversión: fondos, pagarés, cetes y portafolios patrimoniales."
+    },
+    {
+      "domain_id": "DOM_NOMINA",
+      "domain_name": "Nómina",
+      "dept_id": "DEP_NEGOCIO_MINORISTA",
+      "enabled": true,
+      "description": "Servicios de dispersión de nómina, crédito nómina y beneficios asociados a empleados de empresas clientes."
+    },
+    {
+      "domain_id": "DOM_TARJETAS_TDC",
+      "domain_name": "Tarjetas TdC",
+      "dept_id": "DEP_CREDITOS",
+      "enabled": true,
+      "description": "Tarjetas de crédito: tipos, beneficios, estados de cuenta, puntos y gestión de deuda."
+    },
+    {
+      "domain_id": "DOM_PUNTOS_PROMO",
+      "domain_name": "Puntos y Promociones",
+      "dept_id": "DEP_NEGOCIO_MINORISTA",
+      "enabled": true,
+      "description": "Programas de lealtad, acumulación de puntos, cashback y promociones vigentes para productos DemoBank."
+    },
+    {
+      "domain_id": "DOM_GLOMO_WEB",
+      "domain_name": "Glomo y WEB",
+      "dept_id": "DEP_TECNOLOGIA",
+      "enabled": true,
+      "description": "Canales digitales de banca: app móvil (DemoBank México), banca por internet y experiencia de usuario digital."
+    },
+    {
+      "domain_id": "DOM_SALUD_FINANCIERA",
+      "domain_name": "Salud Financiera / Edufin",
+      "dept_id": "DEP_NEGOCIO_MINORISTA",
+      "enabled": true,
+      "description": "Contenidos de educación financiera, bienestar económico y herramientas de planificación personal."
+    },
+    {
+      "domain_id": "DOM_ANTIFRAUDE",
+      "domain_name": "Antifraude",
+      "dept_id": "DEP_RIESGOS",
+      "enabled": true,
+      "description": "Procedimientos, alertas y documentación operativa para la prevención, detección y respuesta ante fraude."
+    }
+  ]
+}

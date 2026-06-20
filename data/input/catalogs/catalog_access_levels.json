@@ -1,0 +1,75 @@
+{
+  "version": "catalog.v1",
+  "metadata": {
+    "name": "Niveles de Acceso a Documentos",
+    "description": "Permisos disponibles que un usuario puede tener sobre un documento en el grafo.",
+    "last_updated": "2026-05-15",
+    "maintainer": "Estrategia Documental",
+    "bindex_field": "access[].access_level"
+  },
+  "values": [
+    {
+      "code": "READ",
+      "name": "Solo lectura",
+      "enabled": true,
+      "description": "Permite consultar y visualizar el documento sin modificarlo ni comentarlo.",
+      "permissions": ["view"]
+    },
+    {
+      "code": "COMMENT",
+      "name": "Lectura y comentarios",
+      "enabled": true,
+      "description": "Permite visualizar el documento y añadir anotaciones o comentarios no vinculantes.",
+      "permissions": ["view", "comment"]
+    },
+    {
+      "code": "WRITE",
+      "name": "Lectura y edición",
+      "enabled": true,
+      "description": "Permite visualizar, editar el contenido y añadir comentarios. Uso típico: colaboradores activos.",
+      "permissions": ["view", "edit", "comment"]
+    },
+    {
+      "code": "REVIEW",
+      "name": "Revisión formal",
+      "enabled": true,
+      "description": "Permite revisar el documento en el contexto de un flujo de aprobación y emitir veredicto.",
+      "permissions": ["view", "comment", "approve_or_reject"]
+    },
+    {
+      "code": "PUBLISH",
+      "name": "Publicación",
+      "enabled": true,
+      "description": "Permite publicar el documento o moverlo a estado activo tras aprobación.",
+      "permissions": ["view", "edit", "comment", "publish"]
+    },
+    {
+      "code": "OWNER",
+      "name": "Propietario",
+      "enabled": true,
+      "description": "Responsable principal del documento. Puede editar, publicar, delegar accesos y marcar para eliminación.",
+      "permissions": ["view", "edit", "comment", "approve", "publish", "delete", "manage_access"]
+    },
+    {
+      "code": "ADMIN",
+      "name": "Administrador documental",
+      "enabled": true,
+      "description": "Control total sobre el documento, incluyendo cambio de propietario y auditoría de accesos.",
+      "permissions": ["view", "edit", "comment", "approve", "publish", "delete", "manage_access", "audit"]
+    },
+    {
+      "code": "NO_ACCESS",
+      "name": "Sin acceso",
+      "enabled": true,
+      "description": "Acceso explícitamente denegado. Útil para excepciones individuales cuando el org-level es ALLOW.",
+      "permissions": []
+    },
+    {
+      "code": "TEMP_ACCESS",
+      "name": "Acceso temporal",
+      "enabled": true,
+      "description": "Acceso de lectura concedido por un período limitado, generalmente para auditorías o investigaciones.",
+      "permissions": ["view"]
+    }
+  ]
+}

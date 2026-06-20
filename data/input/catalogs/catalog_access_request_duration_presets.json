@@ -1,0 +1,40 @@
+{
+  "version": "catalog.v1",
+  "metadata": {
+    "name": "Duraciones de Solicitud de Acceso",
+    "description": "Ventanas temporales permitidas para solicitudes de acceso READ desde Bindex.",
+    "last_updated": "2026-06-01",
+    "maintainer": "Estrategia Documental",
+    "bindex_field": "access_requests[].duration_hours"
+  },
+  "values": [
+    {
+      "code": "ONE_HOUR",
+      "name": "1 hora",
+      "enabled": true,
+      "duration_hours": 1,
+      "description": "Acceso puntual para consulta rapida."
+    },
+    {
+      "code": "ONE_DAY",
+      "name": "1 dia",
+      "enabled": true,
+      "duration_hours": 24,
+      "description": "Acceso temporal para trabajo operativo del dia."
+    },
+    {
+      "code": "ONE_WEEK",
+      "name": "1 semana",
+      "enabled": true,
+      "duration_hours": 168,
+      "description": "Acceso temporal para una revision o proyecto corto."
+    },
+    {
+      "code": "ONE_MONTH",
+      "name": "1 mes",
+      "enabled": true,
+      "duration_hours": 720,
+      "description": "Maximo self-service permitido en la demo; requiere justificacion auditada."
+    }
+  ]
+}

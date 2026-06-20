@@ -1,0 +1,20 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: bindex-postgres
+    environment:
+      POSTGRES_USER: bindex
+      POSTGRES_PASSWORD: bindex_dev_password
+      POSTGRES_DB: bindex_chat_history
+    ports:
+      - "5432:5432"
+    volumes:
+      - bindex_postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U bindex -d bindex_chat_history"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  bindex_postgres_data:

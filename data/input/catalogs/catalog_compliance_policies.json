@@ -1,0 +1,96 @@
+{
+  "version": "catalog.v1",
+  "metadata": {
+    "name": "Políticas de Cumplimiento Normativo",
+    "description": "Marcos regulatorios y normas corporativas aplicables a la clasificación, retención y tratamiento de documentos.",
+    "last_updated": "2026-06-03",
+    "maintainer": "Cumplimiento Normativo",
+    "bindex_field": "compliance_policy"
+  },
+  "values": [
+    {
+      "code": "TR-MX-NO-ENG-003-21",
+      "name": "Norma para la Clasificación de la Información (DemoBank México)",
+      "scope": "Local/Corporativo",
+      "enabled": true,
+      "description": "Regula la asignación de niveles de sensibilidad a los activos informacionales de Engineering."
+    },
+    {
+      "code": "E2E-292002",
+      "name": "Modelo de Seguridad: Agente Gen AI Cross",
+      "scope": "Tecnológico/IA",
+      "enabled": true,
+      "description": "Establece los requisitos de tratamiento seguro, persistencia y anonimización de datos masivos consumidos por Inteligencia Artificial."
+    },
+    {
+      "code": "CIDA-2026",
+      "name": "Norma Criterios de Clasificación de Activos bajo Principios CIDA",
+      "scope": "Gobernanza Global",
+      "enabled": true,
+      "description": "Evalúa el impacto multidimensional en Confidencialidad, Integridad, Disponibilidad y Autenticidad."
+    },
+    {
+      "code": "LIFECYCLE-DemoBank-2026",
+      "name": "Norma de Tratamiento durante el Ciclo de Vida de la Información",
+      "scope": "Gobernanza/OpEx",
+      "enabled": true,
+      "description": "Regula los plazos de retención y los disparadores lógicos para la Fase de Destrucción de documentos obsoletos."
+    },
+    {
+      "code": "TLP-2.0",
+      "name": "Traffic Light Protocol v2.0",
+      "scope": "Compartición",
+      "enabled": true,
+      "description": "Protocolo de etiquetado visual (RED, AMBER, GREEN, CLEAR) enfocado en determinar el alcance permitido de difusión interna/externa."
+    },
+    {
+      "code": "GDPR",
+      "name": "General Data Protection Regulation",
+      "scope": "Internacional/Privacidad",
+      "enabled": true,
+      "description": "Marco normativo para la protección de datos personales y PII a nivel global."
+    },
+    {
+      "code": "SOX",
+      "name": "Sarbanes-Oxley Act",
+      "scope": "Internacional/Financiero",
+      "enabled": true,
+      "description": "Regulación de control financiero y auditoría aplicable a documentación contable corporativa."
+    },
+    {
+      "code": "PCI-DSS",
+      "name": "Payment Card Industry Data Security Standard",
+      "scope": "Pagos",
+      "enabled": true,
+      "description": "Estándar de seguridad para el tratamiento de datos de tarjetas de pago y transacciones financieras."
+    },
+    {
+      "code": "ISO-27002",
+      "name": "ISO/IEC 27002",
+      "scope": "Internacional/Seguridad",
+      "enabled": true,
+      "description": "Estándar de referencia para controles y buenas prácticas de seguridad de la información."
+    },
+    {
+      "code": "NIST-SP800-53-R5",
+      "name": "NIST Special Publication 800-53 Revision 5",
+      "scope": "Internacional/Controles",
+      "enabled": true,
+      "description": "Catálogo de controles de seguridad y privacidad para sistemas de información y organizaciones."
+    },
+    {
+      "code": "DORA",
+      "name": "Digital Operational Resilience Act",
+      "scope": "Unión Europea/Resiliencia Operacional",
+      "enabled": true,
+      "description": "Regulación europea para la resiliencia operacional digital en entidades financieras y proveedores TIC."
+    },
+    {
+      "code": "LFPDPPP-MX",
+      "name": "Ley Federal de Protección de Datos Personales en Posesión de los Particulares",
+      "scope": "México/Privacidad",
+      "enabled": true,
+      "description": "Marco mexicano para la protección de datos personales; complementa GDPR en contexto local."
+    }
+  ]
+}

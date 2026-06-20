@@ -1,0 +1,42 @@
+{
+  "version": "catalog.v1",
+  "metadata": {
+    "name": "Estados de Solicitud de Acceso",
+    "description": "Estados para solicitudes temporales y auditables de acceso documental. La demo usa APPROVED con approval_mode DEMO_AUTO_APPROVED; un flujo productivo puede iniciar en PENDING.",
+    "last_updated": "2026-06-01",
+    "maintainer": "Estrategia Documental",
+    "bindex_field": "access_requests[].status"
+  },
+  "values": [
+    {
+      "code": "PENDING",
+      "name": "Pendiente",
+      "enabled": true,
+      "description": "La solicitud fue creada y espera aprobacion humana o automatica segun politica."
+    },
+    {
+      "code": "APPROVED",
+      "name": "Aprobada",
+      "enabled": true,
+      "description": "La solicitud fue aprobada y puede crear un ACCESS_OVERRIDE temporal con valid_until."
+    },
+    {
+      "code": "REJECTED",
+      "name": "Rechazada",
+      "enabled": true,
+      "description": "La solicitud fue revisada y no genero acceso."
+    },
+    {
+      "code": "EXPIRED",
+      "name": "Expirada",
+      "enabled": true,
+      "description": "La ventana temporal finalizo. El ABAC resolver ignora overrides fuera de vigencia."
+    },
+    {
+      "code": "REVOKED",
+      "name": "Revocada",
+      "enabled": true,
+      "description": "La autorizacion fue cancelada antes de su valid_until."
+    }
+  ]
+}
